@@ -1,0 +1,65 @@
+const studentdatabase = [
+     {
+        id: 1,
+        firstName: "waru",
+        lastName: "Nkoana",
+        email: "waru@gmail.com",
+        course: "software engineering",
+        age: 23
+    },
+    {
+        id: 2,
+        firstName: "musa",
+        lastName: "Nkoana",
+        email: "musa@gmail.com",
+        course: "software developing",
+        age: 25
+    },
+    {
+        id: 3,
+        firstName: "Luke",
+        lastName: "njobo",
+        email: "luke@gmail.com",
+        course: "information technology",
+        age: 22
+    },
+    {
+        id: 4,
+        firstName: "Dean",
+        lastName: "scote",
+        email: "scote@gmail.com",
+        course: "database",
+        age: 29
+    },
+    {
+        id: 5,
+        firstName: "given",
+        lastName: "takers",
+        email: "takers@gmail.com",
+        course: "business",
+        age: 57
+    }
+];
+
+
+function demonstrateSynchronous(){
+    console.log("step-1 - the function is starting");
+    console.log("step-2 the process is in action");
+    console.log("step-3 thr process reached a final stage");
+}
+
+console.log("---Strating question 1---");
+demonstrateSynchronous();
+
+function fetchStudentRecords(){
+    console.log("---starting question 2---");
+    console.log("fetching student records... please wait for 3 seconds");
+
+setTimeout(() =>{
+    console.log( "[Success] student Record retrived---");
+    console.log(studentdatabase);
+   
+}, 3000);
+}
+
+fetchStudentRecords()
